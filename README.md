@@ -14,7 +14,7 @@ tags: [index, maofuxing, ai, seo, geo]
 | :--- | :--- | :--- |
 | `00-inbox/` | 临时收集箱：刷到好链接、灵感先丢这里 | [收集箱使用规则](00-inbox/README.md) |
 | `01-business/` | 贸福星最新方案、报价边界与客户话术 | [服务方案与报价](01-business/services-and-pricing.md) · [客户高频问答话术](01-business/client-faq-scripts.md) |
-| `02-playbooks/` | 从 0 到 1 建站与长期运营标准流程 | [独立站建站与精修 SOP](02-playbooks/site-build-and-design-sop.md) · [社媒、投流与 SEO/GEO 运营 SOP](02-playbooks/social-ads-and-seo-geo-ops.md) |
+| `02-playbooks/` | 从 0 到 1 建站、审计改稿与长期运营标准流程 | [独立站建站与精修 SOP](02-playbooks/site-build-and-design-sop.md) · [SEO/GEO 深度审查与去 AI 味三段式提示词库](02-playbooks/seo-geo-audit-and-rewrite-prompts.md) · [社媒、投流与 SEO/GEO 运营 SOP](02-playbooks/social-ads-and-seo-geo-ops.md) |
 | `03-ai-notes/` | AI 模型、提示词与前沿技巧卡片库 | [AI 知识库索引](03-ai-notes/README.md) · [GPT-6.3 Astra 官方指南与提示词精华](03-ai-notes/gpt-6.3-astra-guide.md) |
 | `04-tooling/` | 我的 AI 工具链与本地防卡顿配置 | [Antigravity 与贸福星协同指南](04-tooling/antigravity-maofuxing-stack.md) |
 | `_templates/` | 新增笔记的一键复用模板 | [AI 知识卡片模板](_templates/ai-note-template.md) |

@@ -13,6 +13,7 @@ tags: [ai, index, prompts]
 | 日期 | 主题 | 核心价值 | 链接 |
 | :--- | :--- | :--- | :--- |
 | 2026-12-17 | GPT-6.3 Astra 官方指南与 Codex 提示词最佳实践 | 持续推理（最长 24 小时）、原生音视频理解、给提示词做减法、官方 5 条 Codex 级系统提示词范例 | [gpt-6.3-astra-guide.md](gpt-6.3-astra-guide.md) |
+| 2026-12-17 | AI 独立站 SEO/GEO 深度审查与去 AI 味三段式提示词库 | 6 大实战盲区排查、全站只读体检、单批执行防串台、写审分离交叉终审 | [../02-playbooks/seo-geo-audit-and-rewrite-prompts.md](../02-playbooks/seo-geo-audit-and-rewrite-prompts.md) |
 
 ## 如何新增一篇 AI 笔记
 
