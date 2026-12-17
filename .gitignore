@@ -1,0 +1,21 @@
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*.secret
+*credentials*
+*password*
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.obsidian/workspace*.json
+
+# Temporary exports and raw client data
+tmp/
+*.tmp
+*.log
