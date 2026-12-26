@@ -1,6 +1,6 @@
 ---
 title: 社媒建账、Facebook 投流衔接与 SEO/GEO 日常运营 SOP
-updated: 2026-12-17
+updated: 2026-12-26
 tags: [sop, social, facebook-ads, seo, geo, operations]
 ---
 
@@ -28,7 +28,11 @@ tags: [sop, social, facebook-ads, seo, geo, operations]
 - [ ] **筛选门槛清晰**：针对 B2B 客户，在文案与表单问题里明确业务类型（批发商/品牌方/工厂）与采购品类，辅助过滤 C 端散客。
 - [ ] **数据追踪配置**：确认独立站访客监控、GA4 及广告像素/回传事件正常，方便后续做独立站访客再营销与类似受众扩量。
 
-## 三、SEO & GEO 日常运营节奏（基于 `seo.maofuxing.cn`）
+## 三、SEO & GEO 日常运营节奏（基于 `seo.maofuxing.cn` 与 `mfx-seo-workflow-system`）
+
+### 统一工作流入口（v2.0.7 起）
+- 客户老站运营陪跑优先使用官方技能包 **`/mfx-seo-workflow-system`**（`mfx-toolkit v2-Alpha`，最新 `v2.0.7`）的「01 旧站接管 / 查进度」，日常无需背步骤，直接带 `/mfx-seo-workflow-system` 问下一步或回复「编号 + 客户名或域名」即可。
+- 固定 13 项任务菜单与旧站接管 4 步节奏见 [贸福星 SEO 工作流系统 v2.0.7 运营指南](mfx-seo-workflow-v207-ops.md)。
 
 ### 每周例行动作
 1. **内容更新**：围绕已规划的 GEO 主题集群，持续产出并审核「行业百科、行业趋势、解决方案、采购指南」博客、客户案例与新闻资讯。

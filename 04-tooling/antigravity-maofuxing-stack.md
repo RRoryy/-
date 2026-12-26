@@ -1,7 +1,7 @@
 ---
 title: Antigravity 与贸福星协同工具链配置指南
-updated: 2026-12-17
-tags: [tooling, antigravity, maofuxing, impeccable, semrush, ego-browser]
+updated: 2026-12-26
+tags: [tooling, antigravity, maofuxing, codex, impeccable, semrush, ego-browser, mfx-seo-workflow-system]
 ---
 
 # Antigravity 与贸福星协同工具链配置指南
@@ -18,6 +18,7 @@ tags: [tooling, antigravity, maofuxing, impeccable, semrush, ego-browser]
 
 | 能力 / 工具 | 位置或方式 | 作用 | 日常开销 |
 | :--- | :--- | :--- | :--- |
+| `mfx-seo-workflow-system`（v2.0.7） | 贸福星官方技能包（`$DSH_HOME/skills-sets/mfx-seo-workflow-system/`，只读） | 从建站扩展至完整 SEO 运营陪跑，含固定 13 项菜单（01 旧站接管至 13 密钥配置），与建站包 `mfx-site-toolkit` 分工协同；详单见 [运营指南](../02-playbooks/mfx-seo-workflow-v207-ops.md) | 按需调用 |
 | `impeccable`（v4.10.0） | 按需 Skill（`~/.gemini/config/skills/impeccable/`） | 前端审美审查（`critique`）、62 条反 AI 模板检测（`audit`/`detect`）、精细改版（`bolder`/`layout`/`polish`/`live`） | 极轻（按需触发） |
 | `semrush-seo-geo` | 按需 Skill（`~/.gemini/config/skills/semrush-seo-geo/`） | 规范 Semrush 入口访问流程及 Google SEO + GEO 补词与回写标准 | 极轻（按需触发） |
 | `windows-computer-use` | 本地插件（默认关闭 `disabled: true`） | 需要查看或操作 Windows 桌面客户端（如贸福星桌面端）时临时打开，用完即关 | 关闭时为 0 |
@@ -26,7 +27,8 @@ tags: [tooling, antigravity, maofuxing, impeccable, semrush, ego-browser]
 
 ## 三、常用高频口令速查
 
+- **查 SEO 运营下一步 / 接管旧站**：`/mfx-seo-workflow-system`（询问接下来做什么，或直接回复「01 + 客户名或域名」）
 - **查页面合不合理**：`用 impeccable 对当前页面做一次 critique 并跑 detect，同时保留贸福星的 media.config.json 和 page:audit 约束`
 - **重做平庸区块**：`用 impeccable bolder 重做这个 Hero 板块，严格对齐项目里的 DESIGN.md`
 - **补充 SEO + GEO 词库**：`打开 Semrush，按目标市场帮我补充这个行业的 KD%、搜索意图、竞品词缺口和 AI Overview 问答词`
-- **提炼新看到的 AI 文章进知识库**：`帮我阅读这个链接，核实一手内容后提炼成 AI 知识卡片放到 maofuxing-kb/03-ai-notes/，重点写出怎么用到我的独立站工作里`
+- **提炼新看到的 AI 文章进知识库**：`帮我阅读这个链接，核实一手内容后提炼成 AI 知识卡片放到个人知识库 03-ai-notes/，重点写出怎么用到我的独立站工作里`
